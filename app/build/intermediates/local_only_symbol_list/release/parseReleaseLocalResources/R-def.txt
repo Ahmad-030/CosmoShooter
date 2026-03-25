@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+color card_bg
+color cyan
+color dark_bg
+color gray
+color ic_launcher_background
+color purple_enemy
+color red_accent
+color white
+id btnAbout
+id btnBack
+id btnDeleteHistory
+id btnExit
+id btnHighScore
+id btnHistory
+id btnMenu
+id btnPlay
+id btnReset
+id btnRetry
+id btnTips
+id historyContainer
+id tvFinalScore
+id tvHighScore
+layout activity_about
+layout activity_game_over
+layout activity_high_score
+layout activity_history
+layout activity_menu
+layout activity_splash
+layout activity_tips
+mipmap ic_launcher
+mipmap ic_launcher_foreground
+mipmap ic_launcher_round
+string app_name
+style AppTheme

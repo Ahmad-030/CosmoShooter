@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#020510"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingLeft="28dp"
+        android:paddingRight="28dp"
+        android:paddingTop="48dp"
+        android:paddingBottom="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🚀"
+            android:textSize="64sp"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cosmoshooter"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#00E5FF"
+            android:layout_marginTop="12dp"
+            android:gravity="center" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Space Arcade Shooter"
+            android:textSize="14sp"
+            android:textColor="#37474F"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:layout_marginBottom="32dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About this game"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#00E5FF"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cosmoshooter is a fast-paced space arcade game where you pilot a spaceship and destroy waves of incoming enemies.\n\nAvoid collisions and survive as long as possible while building up your score. Enemies fall faster the higher your score climbs."
+            android:textSize="15sp"
+            android:textColor="#B0BEC5"
+            android:lineSpacingMultiplier="1.5"
+            android:layout_marginBottom="28dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Features"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#00E5FF"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="• Simple one-touch shoot and drag controls\n• Endless gameplay with escalating difficulty\n• High score tracking with SharedPreferences\n• Last 5 games score history\n• Minimal dark space-themed design"
+            android:textSize="15sp"
+            android:textColor="#B0BEC5"
+            android:lineSpacingMultiplier="1.6"
+            android:layout_marginBottom="36dp" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="← Back"
+            android:textSize="16sp"
+            android:textColor="#00E5FF"
+            android:backgroundTint="#0A1628" />
+
+    </LinearLayout>
+</ScrollView>

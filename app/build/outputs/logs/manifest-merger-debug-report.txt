@@ -1,0 +1,344 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:2:1-32:12
+INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:2:1-32:12
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c5015974dc589d6d8e1fea27031f9f18\transformed\material-1.12.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\efcf1dc043f39f8cfbcdf975c1be800e\transformed\constraintlayout-2.2.0\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\ff98eb1e3ab3c829d5bbf4bf7330ce24\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\5860b38eebf57127c39ba31737b304d4\transformed\appcompat-1.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\2cbf99ccf725c6996f9d325233e8e174\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\amtal\.gradle\caches\8.11.1\transforms\d18f01c906cf86ce9211769abc4b81c0\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\amtal\.gradle\caches\8.11.1\transforms\120b21e9d7d921de0a2a6e57b905c56b\transformed\jetified-activity-1.9.3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\5958ed5f33e21e597e1245ad6defab2a\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\22c2f76411a9f2a777be740c71b95613\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\d1046caa1c4cddac29b12200cfc4bb16\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a9548a19f24e759c2469fdf600ebd7ab\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\fd6ac0730eea25c614b7b22502cbd56f\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\17a05b1383462b007f2d88e897884eb9\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\913c8fda94238e334c3b09bfac47b738\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\12a6615d8da6a5970daa253b2c109846\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0b096edf00466c6993224d93a9a26943\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\053b444e6ae184ccc6d1637419e322e9\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\9349a34b9587b3a97b90b954831d7984\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\f3311f088b5d3fb6f773f132ae28e3ed\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\b6fbb6e8a1b48c075275ed04f4bb9ecf\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\9c805ae9b5552bda73f780c3010463dc\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\7c527ed26a87d0197a31f7cfd3e8d38e\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\f21006593b18357a8f02fd3cbe0a80c2\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\94c95252911ab84be9162b22c5c66414\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\d9b1a40429c21ffce0cd78125a2fec17\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\ed5e9d7eddc663e1cf399572eeab26b2\transformed\recyclerview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\b329da91ae223972a3f429d2bb9496f7\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\380470e16a659694964430e088f188b2\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\26ff0c2403b0b1d360540247b10069e7\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c74d2f4adaf297b6149749d791244d06\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\952b08dadbfd0302bf5f83420cab20e8\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\e204d7df7a284d255f3cccdb5bf8d39a\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0396af80b2d39b0effa21609385ac7e7\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\4386b5679eae6bfd0cffd10647095cce\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\1ea9653f01ec1eaff66a4fe12f2cf9ea\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\635a5816a66b36b135e39b6a911fde79\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\501638da59fe788dea6e0e37c6db8e51\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\af608948eba4229dab94ddcd57790048\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:2:11-69
+application
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:4:5-30:19
+INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:4:5-30:19
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c5015974dc589d6d8e1fea27031f9f18\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c5015974dc589d6d8e1fea27031f9f18\transformed\material-1.12.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\efcf1dc043f39f8cfbcdf975c1be800e\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\efcf1dc043f39f8cfbcdf975c1be800e\transformed\constraintlayout-2.2.0\AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0b096edf00466c6993224d93a9a26943\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0b096edf00466c6993224d93a9a26943\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c74d2f4adaf297b6149749d791244d06\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c74d2f4adaf297b6149749d791244d06\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0396af80b2d39b0effa21609385ac7e7\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0396af80b2d39b0effa21609385ac7e7\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:9:9-35
+	android:label
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:7:9-41
+	android:roundIcon
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:8:9-54
+	android:icon
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:6:9-43
+	android:allowBackup
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:5:9-35
+	android:theme
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:10:9-40
+activity#com.gramanop.cosmoshooter.SplashActivity
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:12:9-20:20
+	android:screenOrientation
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:15:13-49
+	android:exported
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:14:13-36
+	android:name
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:13:13-43
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:16:13-19:29
+action#android.intent.action.MAIN
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:17:17-69
+	android:name
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:17:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:18:17-77
+	android:name
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:18:27-74
+activity#com.gramanop.cosmoshooter.MenuActivity
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:22:9-115
+	android:screenOrientation
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:22:52-88
+	android:exported
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:22:89-113
+	android:name
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:22:19-47
+activity#com.gramanop.cosmoshooter.GameActivity
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:23:9-115
+	android:screenOrientation
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:23:52-88
+	android:exported
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:23:89-113
+	android:name
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:23:19-47
+activity#com.gramanop.cosmoshooter.GameOverActivity
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:24:9-115
+	android:screenOrientation
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:24:52-88
+	android:exported
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:24:89-113
+	android:name
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:24:19-51
+activity#com.gramanop.cosmoshooter.HighScoreActivity
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:25:9-116
+	android:screenOrientation
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:25:53-89
+	android:exported
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:25:90-114
+	android:name
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:25:19-52
+activity#com.gramanop.cosmoshooter.HistoryActivity
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:26:9-115
+	android:screenOrientation
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:26:52-88
+	android:exported
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:26:89-113
+	android:name
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:26:19-50
+activity#com.gramanop.cosmoshooter.TipsActivity
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:27:9-115
+	android:screenOrientation
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:27:52-88
+	android:exported
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:27:89-113
+	android:name
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:27:19-47
+activity#com.gramanop.cosmoshooter.AboutActivity
+ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:28:9-115
+	android:screenOrientation
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:28:52-88
+	android:exported
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:28:89-113
+	android:name
+		ADDED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml:28:19-48
+uses-sdk
+INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml
+INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c5015974dc589d6d8e1fea27031f9f18\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c5015974dc589d6d8e1fea27031f9f18\transformed\material-1.12.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\efcf1dc043f39f8cfbcdf975c1be800e\transformed\constraintlayout-2.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\efcf1dc043f39f8cfbcdf975c1be800e\transformed\constraintlayout-2.2.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\ff98eb1e3ab3c829d5bbf4bf7330ce24\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\ff98eb1e3ab3c829d5bbf4bf7330ce24\transformed\jetified-appcompat-resources-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\5860b38eebf57127c39ba31737b304d4\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\5860b38eebf57127c39ba31737b304d4\transformed\appcompat-1.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\2cbf99ccf725c6996f9d325233e8e174\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\2cbf99ccf725c6996f9d325233e8e174\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\amtal\.gradle\caches\8.11.1\transforms\d18f01c906cf86ce9211769abc4b81c0\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\amtal\.gradle\caches\8.11.1\transforms\d18f01c906cf86ce9211769abc4b81c0\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\amtal\.gradle\caches\8.11.1\transforms\120b21e9d7d921de0a2a6e57b905c56b\transformed\jetified-activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.3] C:\Users\amtal\.gradle\caches\8.11.1\transforms\120b21e9d7d921de0a2a6e57b905c56b\transformed\jetified-activity-1.9.3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\5958ed5f33e21e597e1245ad6defab2a\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\5958ed5f33e21e597e1245ad6defab2a\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\22c2f76411a9f2a777be740c71b95613\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\22c2f76411a9f2a777be740c71b95613\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\d1046caa1c4cddac29b12200cfc4bb16\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\d1046caa1c4cddac29b12200cfc4bb16\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a9548a19f24e759c2469fdf600ebd7ab\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a9548a19f24e759c2469fdf600ebd7ab\transformed\dynamicanimation-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\fd6ac0730eea25c614b7b22502cbd56f\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\fd6ac0730eea25c614b7b22502cbd56f\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\17a05b1383462b007f2d88e897884eb9\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\17a05b1383462b007f2d88e897884eb9\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\913c8fda94238e334c3b09bfac47b738\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\913c8fda94238e334c3b09bfac47b738\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\12a6615d8da6a5970daa253b2c109846\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\12a6615d8da6a5970daa253b2c109846\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0b096edf00466c6993224d93a9a26943\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0b096edf00466c6993224d93a9a26943\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\053b444e6ae184ccc6d1637419e322e9\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\053b444e6ae184ccc6d1637419e322e9\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\9349a34b9587b3a97b90b954831d7984\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\9349a34b9587b3a97b90b954831d7984\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\f3311f088b5d3fb6f773f132ae28e3ed\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\f3311f088b5d3fb6f773f132ae28e3ed\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\b6fbb6e8a1b48c075275ed04f4bb9ecf\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\b6fbb6e8a1b48c075275ed04f4bb9ecf\transformed\jetified-core-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\9c805ae9b5552bda73f780c3010463dc\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\9c805ae9b5552bda73f780c3010463dc\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\7c527ed26a87d0197a31f7cfd3e8d38e\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\7c527ed26a87d0197a31f7cfd3e8d38e\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\f21006593b18357a8f02fd3cbe0a80c2\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\f21006593b18357a8f02fd3cbe0a80c2\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\94c95252911ab84be9162b22c5c66414\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\94c95252911ab84be9162b22c5c66414\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\d9b1a40429c21ffce0cd78125a2fec17\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\d9b1a40429c21ffce0cd78125a2fec17\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\ed5e9d7eddc663e1cf399572eeab26b2\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\ed5e9d7eddc663e1cf399572eeab26b2\transformed\recyclerview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\b329da91ae223972a3f429d2bb9496f7\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\b329da91ae223972a3f429d2bb9496f7\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\380470e16a659694964430e088f188b2\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\380470e16a659694964430e088f188b2\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\26ff0c2403b0b1d360540247b10069e7\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\26ff0c2403b0b1d360540247b10069e7\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c74d2f4adaf297b6149749d791244d06\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c74d2f4adaf297b6149749d791244d06\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\952b08dadbfd0302bf5f83420cab20e8\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\952b08dadbfd0302bf5f83420cab20e8\transformed\jetified-tracing-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\e204d7df7a284d255f3cccdb5bf8d39a\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\e204d7df7a284d255f3cccdb5bf8d39a\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0396af80b2d39b0effa21609385ac7e7\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0396af80b2d39b0effa21609385ac7e7\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\4386b5679eae6bfd0cffd10647095cce\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\4386b5679eae6bfd0cffd10647095cce\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\1ea9653f01ec1eaff66a4fe12f2cf9ea\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\1ea9653f01ec1eaff66a4fe12f2cf9ea\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\635a5816a66b36b135e39b6a911fde79\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\635a5816a66b36b135e39b6a911fde79\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\501638da59fe788dea6e0e37c6db8e51\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\501638da59fe788dea6e0e37c6db8e51\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\af608948eba4229dab94ddcd57790048\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\af608948eba4229dab94ddcd57790048\transformed\jetified-annotation-experimental-1.4.0\AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\Cosmoshooter\app\src\main\AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0b096edf00466c6993224d93a9a26943\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0b096edf00466c6993224d93a9a26943\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c74d2f4adaf297b6149749d791244d06\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\amtal\.gradle\caches\8.11.1\transforms\c74d2f4adaf297b6149749d791244d06\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\db6eac3f7e05e0945f4f4e7085b7d51c\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0b096edf00466c6993224d93a9a26943\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0b096edf00466c6993224d93a9a26943\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\amtal\.gradle\caches\8.11.1\transforms\0b096edf00466c6993224d93a9a26943\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+permission#com.gramanop.cosmoshooter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+uses-permission#com.gramanop.cosmoshooter.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a269c13f29e76c01e5f01d90c95a81e8\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\amtal\.gradle\caches\8.11.1\transforms\a60ee8c647aa59f90df8af626512a7af\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

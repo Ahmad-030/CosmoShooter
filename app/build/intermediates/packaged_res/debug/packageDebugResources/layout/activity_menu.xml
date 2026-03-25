@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#020510"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:paddingTop="48dp"
+        android:paddingBottom="32dp"
+        android:paddingLeft="32dp"
+        android:paddingRight="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🚀"
+            android:textSize="60sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cosmoshooter"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:textColor="#00E5FF"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Space Arcade Shooter"
+            android:textSize="13sp"
+            android:textColor="#37474F"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="40dp" />
+
+        <Button
+            android:id="@+id/btnPlay"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="▶  Play"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#020510"
+            android:backgroundTint="#00E5FF"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnHighScore"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="🏆  High Score"
+            android:textSize="16sp"
+            android:textColor="#00E5FF"
+            android:backgroundTint="#0A1628"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnHistory"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="📋  History"
+            android:textSize="16sp"
+            android:textColor="#00E5FF"
+            android:backgroundTint="#0A1628"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnTips"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="💡  Tips"
+            android:textSize="16sp"
+            android:textColor="#00E5FF"
+            android:backgroundTint="#0A1628"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnAbout"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="ℹ  About"
+            android:textSize="16sp"
+            android:textColor="#00E5FF"
+            android:backgroundTint="#0A1628"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnExit"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="✕  Exit"
+            android:textSize="16sp"
+            android:textColor="#FF1744"
+            android:backgroundTint="#150A0A" />
+
+    </LinearLayout>
+</ScrollView>

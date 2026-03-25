@@ -1,0 +1,138 @@
+[
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\layout_activity_history.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\layout\\activity_history.xml"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\layout_activity_splash.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\layout_activity_menu.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\layout\\activity_menu.xml"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\layout_activity_about.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\layout_activity_game_over.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\layout\\activity_game_over.xml"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\layout_activity_high_score.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\layout\\activity_high_score.xml"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-debug-31:\\layout_activity_tips.xml.flat",
+        "source": "C:\\Users\\amtal\\.gradle\\daemon\\8.11.1\\com.gramanop.cosmoshooter.app-main-33:\\layout\\activity_tips.xml"
+    },
+    {
+        "merged": "com.gramanop.cosmoshooter.app-debug-31:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.gramanop.cosmoshooter.app-main-33:/mipmap-xhdpi/ic_launcher_round.webp"
+    }
+]
